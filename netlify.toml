@@ -1,0 +1,9 @@
+[build]
+  publish   = "dist"
+  functions = "netlify/functions"
+
+# SPA fallback — all non-function routes → index.html
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
